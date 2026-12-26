@@ -1,0 +1,21 @@
+{
+  "mode": "dark",
+  "colors": {
+    "ground": "#070b14",
+    "side": "#0d1422",
+    "pane": "#131720",
+    "composer": "#191d25",
+    "raised": "#1b1f27",
+    "active": "#222831",
+    "line": "#212730",
+    "edge": "#343c45",
+    "ink": "#dff2ff",
+    "text": "#c5d6e3",
+    "secondary": "#a3b1bd",
+    "muted": "#8b98a3",
+    "blue": "#22d3ee",
+    "soft": "#0c2f3b",
+    "selected": "#0b2733",
+    "accent": "#22d3ee"
+  }
+}
