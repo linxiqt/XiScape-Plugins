@@ -1,5 +1,0 @@
-XiScape MCP connection settings
-
-These small files are independently generated connection descriptors. They contain only the public HTTPS service addresses identified in the linked marketplace listings. The name, trademark, application, server and other intellectual property of each service belong to its respective owner. No server software, credentials, proprietary applications or OAuth material are redistributed in these files.
-
-Use of each service requires a separate account and permission under the provider's terms. Select the minimum access necessary. Review the service address and arguments before a tool call. A verified file signature authenticates this configuration, not the remote service or its responses.
